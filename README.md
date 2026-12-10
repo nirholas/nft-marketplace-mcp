@@ -169,3 +169,42 @@ Both browse tools return a `next_cursor`; pass it back as `cursor` to get the ne
     <a href="https://three.ws">Website</a> · <a href="https://three.ws/changelog">Changelog</a> · <a href="https://github.com/nirholas/three.ws">GitHub</a>
   </sub>
 </p>
+
+<!-- three.ws:growth -->
+## Support the project
+
+If nft-marketplace-mcp saves you time, **[star it on GitHub](https://github.com/nirholas/nft-marketplace-mcp)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
+
+Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=nft-marketplace-mcp%3A%20Browse%20the%20three.ws%20agent%20marketplace%20and%20skills%20catalog%20from%20any%20AI%20agent&url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnft-marketplace-mcp) · [Share on Bluesky](https://bsky.app/intent/compose?text=nft-marketplace-mcp%3A%20Browse%20the%20three.ws%20agent%20marketplace%20and%20skills%20catalog%20from%20any%20AI%20agent%20https%3A%2F%2Fgithub.com%2Fnirholas%2Fnft-marketplace-mcp) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnft-marketplace-mcp) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnft-marketplace-mcp&t=nft-marketplace-mcp%3A%20Browse%20the%20three.ws%20agent%20marketplace%20and%20skills%20catalog%20from%20any%20AI%20agent) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnft-marketplace-mcp&title=nft-marketplace-mcp%3A%20Browse%20the%20three.ws%20agent%20marketplace%20and%20skills%20catalog%20from%20any%20AI%20agent)
+
+## Built for AI agents too
+
+Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/nirholas/nft-marketplace-mcp` and it has the context it needs.
+
+## More from the same author
+
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme): the full catalog, grouped by topic
+- [three.ws](https://three.ws): the platform for 3D AI agents with Solana wallets, a skill marketplace and x402 payments
+- Questions or ideas: [open an issue](https://github.com/nirholas/nft-marketplace-mcp/issues) or [start a discussion](https://github.com/nirholas/nft-marketplace-mcp/discussions)
+
+## Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=nirholas/nft-marketplace-mcp)](https://github.com/nirholas/nft-marketplace-mcp/graphs/contributors)
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nirholas/nft-marketplace-mcp&type=Date)](https://www.star-history.com/#nirholas/nft-marketplace-mcp&Date)
+
+<!-- /three.ws:growth -->
+
+<!-- three.ws:ecosystem -->
+## Part of three.ws
+
+[three.ws](https://three.ws) is a platform for 3D AI agents with Solana wallets: avatars, a skill marketplace, x402 payments and more than seventy MCP servers. `@three-ws/marketplace-mcp` is one package from it.
+
+- Documentation site: https://nirholas.github.io/nft-marketplace-mcp/
+- npm: https://www.npmjs.com/package/@three-ws/marketplace-mcp
+- Canonical source: https://github.com/nirholas/three.ws (this repository is a generated mirror of `packages/marketplace-mcp`)
+- Agent-readable summary: [llms.txt](./llms.txt) and [AGENTS.md](./AGENTS.md)
+- Issues and ideas: https://github.com/nirholas/nft-marketplace-mcp/issues
+<!-- /three.ws:ecosystem -->
